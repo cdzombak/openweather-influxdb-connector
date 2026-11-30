@@ -6,7 +6,7 @@ require (
 	github.com/avast/retry-go v3.0.0+incompatible
 	github.com/briandowns/openweathermap v0.21.1
 	github.com/cdzombak/libwx v1.5.0
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/influxdata/influxdb-client-go/v2 v2.14.0
 	github.com/mrflynn/go-aqi v0.0.9
 )
@@ -19,5 +19,5 @@ require (
 	github.com/oapi-codegen/runtime v1.1.1 // indirect
 	github.com/shopspring/decimal v1.4.0 // indirect
 	golang.org/x/net v0.55.0 // indirect
-	golang.org/x/sync v0.17.0 // indirect
+	golang.org/x/sync v0.19.0 // indirect
 )
